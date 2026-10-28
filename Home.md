@@ -1,1 +1,18 @@
-Welcome to the YTKTV wiki!
+# YTKTV wiki
+
+Everything you need to run a karaoke night with YTKTV.
+
+| Guide | What it covers |
+|---|---|
+| [Getting started](Getting-started) | Installing, connecting the TV and speakers, the first-start setup, your first song |
+| [The mixing console](The-mixing-console) | Microphones, effects and presets, the feedback guard, getting a good sound |
+| [Phones](Phones) | Queueing songs from a phone, waiting times, using a phone as a microphone |
+| [Troubleshooting](Troubleshooting) | Delay, silence, songs that will not play, getting a log for a bug report |
+
+Short answers to common questions are in the [FAQ](https://github.com/TonyD365/YTKTV/blob/main/README.md#faq). Something missing or
+wrong in this guide? [Open an issue](https://github.com/TonyD365/YTKTV/issues/new/choose) or a
+pull request: the guide lives in [`docs/guide`](https://github.com/TonyD365/YTKTV/tree/main/docs/guide) in the repository.
+
+---
+
+<sub>This page is copied from [`docs/guide`](https://github.com/TonyD365/YTKTV/tree/main/docs/guide) in the repository. To change it, edit the file there (a pull request is welcome); edits made only here would be overwritten by the next copy.</sub>
