@@ -4,10 +4,10 @@ Everything you need to run a karaoke night with YTKTV.
 
 | Guide | What it covers |
 |---|---|
-| [Getting started](Getting-started) | Installing, connecting the TV and speakers, the first-start setup, your first song |
+| [Getting started](Getting-started) | Installing, connecting the TV and speakers, the first-start setup, your first song, singing without internet, duets |
 | [The mixing console](The-mixing-console) | Microphones, effects and presets, the feedback guard, getting a good sound |
 | [Phones](Phones) | Queueing songs from a phone, waiting times, using a phone as a microphone |
-| [YTKTV Desk](YTKTV-Desk) | Running several rooms from a front desk: pairing, opening rooms, calls and orders, the till, members, receipts, bookings, shift reports |
+| [YTKTV Desk](YTKTV-Desk) | Running several rooms from a staff terminal: pairing, opening rooms, calls and orders, the till, members, receipts, bookings, stock alerts, records and CSV export, shift reports, updates |
 | [Troubleshooting](Troubleshooting) | Delay, silence, songs that will not play, getting a log for a bug report |
 
 Short answers to common questions are in the [FAQ](https://github.com/TonyD365/YTKTV/blob/main/README.md#faq). Something missing or
