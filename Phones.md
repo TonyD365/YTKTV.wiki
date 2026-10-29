@@ -43,6 +43,16 @@ Phone microphones have not been tested on many phones yet. If yours does not con
 [open an issue](https://github.com/TonyD365/YTKTV/issues/new/choose) with the phone model and
 browser.
 
+## Games, glow sticks and service
+
+- **GAMES** (bottom bar): the same twelve party games as the console, each with its own screen.
+  You play under the name you typed in **REMOTE → Your name**. In liar's dice your dice show
+  only on your phone (hold **Hold to peek**); the TV shows everyone's at the reveal.
+- **✨ Glow stick** (REMOTE): the whole screen lights up in the colours of the TV's edge lights.
+  Tap to stop.
+- **🛎 Service** (REMOTE, in rooms run by a [YTKTV Desk](YTKTV-Desk)): call the staff or order
+  from the menu.
+
 ---
 
 <sub>This page is copied from [`docs/guide`](https://github.com/TonyD365/YTKTV/tree/main/docs/guide) in the repository. To change it, edit the file there (a pull request is welcome); edits made only here would be overwritten by the next copy.</sub>

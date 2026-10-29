@@ -3,6 +3,7 @@
 - [Getting started](Getting-started)
 - [The mixing console](The-mixing-console)
 - [Phones](Phones)
+- [YTKTV Desk](YTKTV-Desk)
 - [Troubleshooting](Troubleshooting)
 
 **Elsewhere**
