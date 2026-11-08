@@ -4,6 +4,7 @@
 - [The mixing console](The-mixing-console)
 - [Phones](Phones)
 - [YTKTV Desk](YTKTV-Desk)
+- [More features](More-features)
 - [Troubleshooting](Troubleshooting)
 
 **Elsewhere**

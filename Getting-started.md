@@ -55,6 +55,20 @@ You can run the setup again at any time from **Settings → Setup**.
 Guests can queue songs from their phones by scanning the QR code in the top right corner of
 the console or on the TV while nothing plays. See [Phones](Phones).
 
+## Songs from your own files
+
+**Settings → Local Songs → Add Folder…** adds a folder of video files (MP4, MKV, WebM, AVI, MOV,
+MPG, VOB and more, in subfolders too). They show first when you search, and the **Local** page
+lists them all. A file named `Artist - Title.mkv` shows the artist under the title.
+
+- **Two audio tracks** (most karaoke MKVs): the instrumental track is copied out of the file, so
+  **Instrumental** works at once, even on a computer without vocal separation. A track titled
+  伴奏, karaoke or instrumental is taken as the instrumental; otherwise the second one is.
+- **One audio track**: the vocals are removed by the vocal separation, like a YouTube song.
+- **Lyrics**: put an `.lrc` file with the same name next to the video.
+
+Press **Look Again** after adding files to a folder.
+
 ## Singing without internet
 
 Press **⬇** on any song (or **Downloads → Download All Favorites**) to keep it on the computer:
@@ -77,6 +91,28 @@ for the other, gold when both sing. The parts come from the marks many duet lyri
 | Key, Tempo | Key down/up (±6 semitones), slower/faster |
 | Guide, Music, Mic | How much of the original singer stays in Instrumental mode; music volume; microphone volume |
 | Crowd | Applause, Cheer, Air Horn, Drum Roll, Lights |
+
+## Keyboard and remote controls
+
+You can run the music without touching the mouse, in any YTKTV window (not while typing in a box):
+
+| Keys | Does |
+|---|---|
+| Space, ⏯ | Play / pause |
+| N, ⏭ | Next song |
+| R, ⏮ | Sing it again |
+| V, Enter / OK | Original / instrumental |
+| ↑ ↓ (or + −) | Music louder / softer |
+| → ← (or ] [) | Key up / down |
+| L | Lyrics on / off |
+| S | Scoring on / off |
+
+USB and Bluetooth remotes and "air mouse" remotes send these same keys, so they work as they
+are. **A TV remote** can drive YTKTV on a Raspberry Pi connected by HDMI: turn on the TV's
+HDMI-CEC (it has a brand name such as Anynet+, SimpLink, Bravia Sync or EasyLink), then run
+`cec-ctl -d /dev/cec0 --playback` once after the Pi starts. The remote's arrows, OK and play
+keys then arrive like keyboard keys; which keys a TV passes on depends on the TV. Most desktop
+computers have no CEC, so this does not work on them.
 
 ## Sound and delay
 

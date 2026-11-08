@@ -61,12 +61,20 @@ for drinks, snacks, help with the equipment or anything else, or to order from t
 Desk beeps, the room's tile turns pink and the call appears in the bar at the bottom. Click it
 when someone is on the way: the room is told **Staff is on the way**.
 
+Each item on the menu can have a picture: in **Settings → Menu and Prices**, press **Choose…**
+in its Picture column. The picture is made small and shown next to the item on the rooms'
+consoles and on the guests' phones; choose it again to change it.
+
 When a product on the menu runs low, it shows in the same bar ("📦 Cola: 2 left", or "sold
 out"). Click it to go to Settings and restock. **Settings → Shop → Warn when stock is down to**
 sets the number (5 at first; 0 turns the warnings off).
 
 Orders appear in the room's panel. Mark them **Delivered** or **Cancel** them (cancelled items go
 back into stock). **🛒 Add Item** adds something the guests ordered at the counter.
+
+A call that waits longer than a set time (3 minutes unless you change it in **Settings →
+Service Calls**) turns bright red in the call bar, shows how long it has waited and beeps
+again. The shift report counts the calls and how many of them waited too long.
 
 ## Checking out: the till
 
@@ -90,7 +98,22 @@ A minimum spend can apply.
 
 The **Members** tab lists members with their stored balance and points. **＋ New Member** needs a
 name and a phone number; **💰 Top Up** adds to the balance. Set the members' discount and the
-points per unit spent in **Settings → Menu and prices**.
+points per unit spent in **Settings → Menu and prices**. **🎂 Birthday** saves a member's
+birthday (MM-DD): on that day they also get the birthday discount set in **Settings → Packages
+and coupons**.
+
+## Packages and coupons
+
+**Settings → Packages and coupons**:
+
+- **Packages** sell room time and items at one price, for example *Party, 3 hours, 1 × Beer
+  tower, $99*. When you open a room, the packages are offered under **How long?**. The bill
+  charges the package; time beyond it is charged by the hour. Hand the included items over
+  yourself (they are printed on the bill).
+- **Coupons** take a percent or an amount off a bill. Each has a code, an optional number of uses
+  and an optional last day. At the till type the code under **Coupon** and press **Apply**; the
+  bill shows it, and a use is counted when the room closes.
+- **Members' birthday discount**: an extra percent off for a member on their birthday.
 
 ## Receipts
 
@@ -115,6 +138,8 @@ room opens as booked. Or mark it **Cancelled** or **No-show**.
   for a moment (its queue and time are kept).
 - **📢 Broadcast**: a message to every open room, or some of them, for 10 or 30 seconds or until
   someone presses **Got it**, optionally pausing the music with a sound.
+- **Local songs only** (**Settings → Room settings**): the room may sing only video files from its
+  own computer's local folders, not YouTube. An open room changes at once.
 - **Room types** (Small, Medium, Large, VIP, Party) with seats, and a price per hour for each
   room if they differ: **Settings → Room settings**.
 - **Menu and stock**: items with a category, price and stock (empty means it never runs out).
@@ -128,9 +153,73 @@ of the takings per hour (for a day) or per day. **Export CSV** saves every sessi
 as a spreadsheet that Excel opens, names in any language included. The top bar shows today's
 takings.
 
+**📈 Insights** shows the last 7, 30 or 90 days at a glance: takings, sessions, spend per session
+and hours sung; the busy hours of the day and the takings per weekday as charts; and the top
+songs, best-selling items, takings per room and how guests paid.
+
 **📋 Shift Report** adds up everything since the last hand-over: sessions, room fees, items,
 takings by payment method, items sold and rooms still open. Print it, then **Hand Over** to start
 the next shift.
+
+## Several staff terminals
+
+One Desk keeps the records (the main Desk); other computers running YTKTV Desk can work on it as
+**staff terminals**, at the bar or upstairs, and see the same rooms, bookings, members and records.
+
+1. On the main Desk open **Settings → Staff Terminals**, give it a name (it is shown in the log),
+   tick **Let other Desks connect as staff terminals** and press **Add Terminal**. A six-digit
+   code and four pictures appear.
+2. On the other computer open YTKTV Desk → **Settings → Staff Terminals → Make This Desk a Staff
+   Terminal…**, pick the main Desk (or type its address), enter the code and a name for this
+   terminal, and press **Connect**. Check that the four pictures match the main Desk's, then
+   open YTKTV Desk again.
+
+A terminal keeps nothing of its own: everything it does happens on the main Desk. If the main
+Desk cannot be reached, the terminal says so at the top and tries again on its own. **Remove**
+on the main Desk, or **Disconnect** on the terminal, ends the pairing.
+
+**On a phone**: Settings → Staff Terminals shows a link and a QR code (`https://<desk address>/staff`).
+Open it on a phone on the same Wi-Fi, accept the browser's security warning once (the Desk's
+certificate is its own, not from a public authority), then enter a code from **Add Terminal**
+and your name. The phone shows the rooms (open with a guest and a length, +30 / +60 minutes,
+check out with the payment method at the usual prices, mark cleaned), the service calls (**On my
+way**) and the orders waiting (**Delivered** or **Cancel**). Discounts and members stay on the
+Desk's till.
+
+**📜 Log** lists everything done on the main Desk and its terminals by day: the time, the
+machine's name and what was done ("Bar: Closed Kids, $60.00 by Card"). Choose a machine to see
+only its actions. Passwords are never written into the log.
+
+## Processing songs on the Desk
+
+A computer with a GPU can do the heavy work for every room: removing the vocals and writing
+the lyrics. The rooms' own computers then need no GPU, even a Raspberry Pi will do.
+
+1. On the main Desk, open **Settings → Process Songs for the Rooms**, press **Download Vocal
+   Separation** and **Download AI Lyrics**, and tick **Separate songs and write lyrics for the
+   rooms on this computer**. Open YTKTV Desk again.
+2. In each room, **Settings → Front Desk → Process songs on the Desk when it offers** is on by
+   default.
+
+The Desk works on every room's current song first, then every room's next one, and so on.
+A song sung in two rooms is done once. Rooms download the instrumental, the melody (for
+scoring) and the lyrics when they are ready. When the Desk is off, does not process songs,
+cannot download a song (the room then sends it the audio), or has not finished the song
+about to be sung within two minutes, the room does it itself, as before.
+
+## Server Mode
+
+In a bigger venue the main Desk can sit in a back office as a server while staff work on the staff terminals. In **Settings → Staff Terminals**, press **Switch to Server Mode…** (the Desk password is asked when one is set). YTKTV Desk closes; open it again and it starts as the server.
+
+Server Mode is kept: the computer starts in it every time until you leave it. Instead of the front desk, the screen shows the server console:
+
+- The Desk's name, its address, the certificate fingerprint staff terminals check, and how long the server has been up.
+- **Rooms online** (and which are offline), **staff terminals** online now, **requests per minute** with the refused or failed ones in the last hour, this computer's **CPU, memory and database size**, **today's** takings, sessions and orders, and **songs for rooms**: how many songs wait for this computer's GPU, the one it is working on, the GPU, and the size of the shared cache (see Processing songs on the Desk).
+- A **live log** of what every machine did, rooms connecting and disconnecting, songs separated and lyrics written (with how long each took), and errors. Filter it by kind, or export it as a CSV file. Server events are kept for a week.
+- **Back Up Now** saves a copy of every record to the `backups` folder in YTKTV's data folder.
+- **Settings** renames the Desk, switches processing songs for the rooms on or off, turns on **Start YTKTV Desk when this computer starts**, and has **Leave Server Mode…** (asks for the Desk password).
+
+While in Server Mode the computer does not go to sleep on its own. Closing the console asks first, because rooms and staff terminals lose the Desk until it is opened again.
 
 ## Settings and the desk password
 
@@ -152,6 +241,11 @@ are sent when the Desk is back. Closed rooms stay closed.
 
 **Can the Desk computer also be a room?** Run YTKTV Desk on its own computer; any other computer
 can be a room.
+
+## Lobby screen
+
+**Settings → Lobby Screen** shows the rooms on a TV outside the desk: free rooms, when busy
+rooms come free, today's bookings and **tonight's best** scores from every room.
 
 ---
 
