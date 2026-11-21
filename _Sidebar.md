@@ -6,6 +6,7 @@
 - [YTKTV Desk](YTKTV-Desk)
 - [More features](More-features)
 - [Troubleshooting](Troubleshooting)
+- [Plugins](Plugins)
 
 **Elsewhere**
 
